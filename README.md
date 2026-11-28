@@ -1,16 +1,80 @@
-## Hi there 👋
+<h1 align="center">Hi, I'm Md Rizwan Karim Lam 👋</h1>
+<h3 align="center">CSE student at Daffodil International University · Cybersecurity, digital forensics & OSINT</h3>
 
-<!--
-**rizwankarimlam/rizwankarimlam** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <a href="https://www.linkedin.com/in/rizwan-karim-lam/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://rizwankarimlam.github.io"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"/></a>
+  <a href="mailto:mdrizwankarim23@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <img src="https://komarev.com/ghpvc/?username=rizwankarimlam&style=for-the-badge&color=blue" alt="Profile views"/>
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🧑‍💻 About me
+
+- 🎓 Final-year **Computer Science & Engineering** student at Daffodil International University (graduating Dec 2026), based in Dhaka, Bangladesh
+- 🛡️ Focused on **digital forensics, OSINT** and building **security tools in Python**
+- 🏆 **Vice President** of the DIU Cyber Security Club and **Research Head** of its Research Wing
+- 💼 Cyber Security Intern (remote) at **Decodelabs** (Jun – Aug 2026)
+- 🚩 CTF & competitions: **9th** AIUB Cisco National Competition · **22nd** EWU CTF 2025 · **29th** BUET CTF 2024
+- 💡 Interested in: blue team / SOC · image forensics · threat detection · machine learning for security
+
+---
+
+### 🚀 Featured projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| [**Image Tamper Detector**](https://github.com/rizwankarimlam/Image-Tamper-Detector) | Digital forensics tool that finds edited photos (copy-move, splicing, retouching) with ELA, noise and double-JPEG analysis plus ML models trained on CASIA 2.0; shows a heatmap of tampered regions and a PDF forensic report · [live demo](https://image-tamper-detector.streamlit.app/) | Python · OpenCV · PyTorch · scikit-learn · Streamlit |
+| [**Mini SOC Dashboard**](https://github.com/rizwankarimlam/Mini-SOC-Dashboard) | Parses SSH, web and firewall logs, detects brute force, port scans, SQL injection and XSS, maps every alert to MITRE ATT&CK and helps investigate suspicious IPs · [live demo](https://mini-soc-dashboard.streamlit.app/) | Python · Streamlit · Pandas · Plotly · AbuseIPDB API |
+| [**PhishGuard**](https://github.com/rizwankarimlam/PhishGuard) | Phishing-email analyser: checks headers, shortened or punycode URLs and urgent wording in .eml/.txt files and scores each email as safe, suspicious or malicious, with JSON/PDF reports | Python · Streamlit |
+| [**Password Strength Checker**](https://github.com/rizwankarimlam/Password-Strength-Checker_V3) | Rates how strong a password is and suggests how to make it harder to crack | Python |
+| [**Caesar & Vigenère Cipher Tool**](https://github.com/rizwankarimlam/Caesar-Cipher-and-Vigen-re-Cipher-Encryption-Decryption-Tool-Python-) | Encrypts and decrypts text with two classic ciphers, built to explore the basics of cryptography | Python |
+
+---
+
+### 🛠️ Tech stack
+
+**Languages**
+<p>
+  <img src="https://skillicons.dev/icons?i=python,c,cpp,java&perline=10" alt="Languages"/>
+</p>
+
+**Machine learning:** scikit-learn · PyTorch · OpenCV · NumPy · Pandas
+
+**Security tools:** Wireshark · FTK Imager · Magnet AXIOM · Oxygen Forensics · MITRE ATT&CK · Log analysis
+
+**Tools & platforms**
+<p>
+  <img src="https://skillicons.dev/icons?i=linux,windows,git,github,vscode&perline=10" alt="Tools"/>
+</p>
+
+---
+
+### 📜 Certifications
+
+- Cybersecurity Career Starter Certification · Hack & Fix (2025)
+- Advent of Cyber 2025 · TryHackMe
+- ISO/IEC 27001 Information Security Associate · SkillFront (2025)
+- Windows API and Red Team Introduction · CourseStack (2025)
+- Network Fundamentals · Coursera (2025)
+- AWS Concepts · DataCamp (2025)
+
+---
+
+### 📊 GitHub stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=rizwankarimlam&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rizwankarimlam&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=rizwankarimlam&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
+</p>
+
+---
+
+### 📫 Reach me
+
+Open to **cybersecurity internships and junior roles**, research collaborations and club or event partnerships. Email me at **mdrizwankarim23@gmail.com** or connect on [LinkedIn](https://www.linkedin.com/in/rizwan-karim-lam/).
