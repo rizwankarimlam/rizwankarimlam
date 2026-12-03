@@ -13,6 +13,7 @@
 ### 🧑‍💻 About me
 
 - 🎓 Final-year **Computer Science & Engineering** student at Daffodil International University (graduating Dec 2026), based in Dhaka, Bangladesh
+- 🔬 Final year project: [**Honeypot Attack Analysis**](https://github.com/rizwankarimlam/Honeypot-Attack-Analysis), an intelligent honeypot-based network attack detection and analysis system with machine learning
 - 🛡️ Focused on **digital forensics, OSINT** and building **security tools in Python**
 - 🏆 **Vice President** of the DIU Cyber Security Club and **Research Head** of its Research Wing
 - 💼 Cyber Security Intern (remote) at **Decodelabs** (Jun – Aug 2026)
@@ -25,6 +26,7 @@
 
 | Project | What it does | Stack |
 |---|---|---|
+| [**Honeypot Attack Analysis**](https://github.com/rizwankarimlam/Honeypot-Attack-Analysis) 🎓 | **Final year project (solo):** runs a Cowrie SSH honeypot with an ELK dashboard in Docker, turns raw logs into labelled attacker sessions (scan, brute force, shell recon, malware dropper and more) and trains ML models to recognise the behaviour early in a session. Best model (Extra Trees) reached **macro-F1 0.80** on 222K real sessions vs 0.15 baseline. Includes a web-attack demo with early-warning alerts mapped to OWASP Top 10 and MITRE ATT&CK · [live demo](https://rizwankarimlam.github.io/Honeypot-Attack-Analysis/) | Python · Cowrie · Docker · ELK Stack · scikit-learn · XGBoost |
 | [**Image Tamper Detector**](https://github.com/rizwankarimlam/Image-Tamper-Detector) | Digital forensics tool that finds edited photos (copy-move, splicing, retouching) with ELA, noise and double-JPEG analysis plus ML models trained on CASIA 2.0; shows a heatmap of tampered regions and a PDF forensic report · [live demo](https://image-tamper-detector.streamlit.app/) | Python · OpenCV · PyTorch · scikit-learn · Streamlit |
 | [**Mini SOC Dashboard**](https://github.com/rizwankarimlam/Mini-SOC-Dashboard) | Parses SSH, web and firewall logs, detects brute force, port scans, SQL injection and XSS, maps every alert to MITRE ATT&CK and helps investigate suspicious IPs · [live demo](https://mini-soc-dashboard.streamlit.app/) | Python · Streamlit · Pandas · Plotly · AbuseIPDB API |
 | [**PhishGuard**](https://github.com/rizwankarimlam/PhishGuard) | Phishing-email analyser: checks headers, shortened or punycode URLs and urgent wording in .eml/.txt files and scores each email as safe, suspicious or malicious, with JSON/PDF reports | Python · Streamlit |
@@ -42,11 +44,11 @@
 
 **Machine learning:** scikit-learn · PyTorch · OpenCV · NumPy · Pandas
 
-**Security tools:** Wireshark · FTK Imager · Magnet AXIOM · Oxygen Forensics · MITRE ATT&CK · Log analysis
+**Security tools:** Cowrie honeypot · ELK Stack (Elasticsearch, Logstash, Kibana) · Wireshark · FTK Imager · Magnet AXIOM · Oxygen Forensics · MITRE ATT&CK · Log analysis
 
 **Tools & platforms**
 <p>
-  <img src="https://skillicons.dev/icons?i=linux,windows,git,github,vscode&perline=10" alt="Tools"/>
+  <img src="https://skillicons.dev/icons?i=linux,windows,docker,git,github,vscode&perline=10" alt="Tools"/>
 </p>
 
 ---
