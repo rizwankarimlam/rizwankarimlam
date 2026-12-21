@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Md Rizwan Karim Lam 👋</h1>
-<h3 align="center">CSE student at Daffodil International University · Cybersecurity, digital forensics & OSINT</h3>
+<h3 align="center">CSE graduate from Daffodil International University · Cybersecurity, digital forensics & OSINT</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/rizwan-karim-lam/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
@@ -12,8 +12,8 @@
 
 ### 🧑‍💻 About me
 
-- 🎓 Final-year **Computer Science & Engineering** student at Daffodil International University (graduating Dec 2026), based in Dhaka, Bangladesh
-- 🔬 Final year project: [**Honeypot Attack Analysis**](https://github.com/rizwankarimlam/Honeypot-Attack-Analysis), an intelligent honeypot-based network attack detection and analysis system with machine learning
+- 🎓 Completed my **B.Sc. in Computer Science & Engineering** at Daffodil International University (Dec 2026), based in Dhaka, Bangladesh
+- 🔬 Final year (thesis) project: [**Honeypot Attack Analysis**](https://github.com/rizwankarimlam/Honeypot-Attack-Analysis), an intelligent honeypot-based network attack detection and analysis system with machine learning
 - 🛡️ Focused on **digital forensics, OSINT** and building **security tools in Python**
 - 🏆 **Vice President** of the DIU Cyber Security Club and **Research Head** of its Research Wing
 - 💼 Cyber Security Intern (remote) at **Decodelabs** (Jun – Aug 2026)
@@ -82,4 +82,4 @@
 
 ### 📫 Reach me
 
-Open to **cybersecurity internships and junior roles**, research collaborations and club or event partnerships. Email me at **mdrizwankarim23@gmail.com** or connect on [LinkedIn](https://www.linkedin.com/in/rizwan-karim-lam/).
+Open to **entry-level / junior cybersecurity roles** (SOC analyst, security analyst, digital forensics), research collaborations and club or event partnerships. Email me at **mdrizwankarim23@gmail.com** or connect on [LinkedIn](https://www.linkedin.com/in/rizwan-karim-lam/).
