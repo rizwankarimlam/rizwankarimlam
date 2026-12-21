@@ -13,7 +13,7 @@
 ### 🧑‍💻 About me
 
 - 🎓 Completed my **B.Sc. in Computer Science & Engineering** at Daffodil International University (Dec 2026), based in Dhaka, Bangladesh
-- 🔬 Final year (thesis) project: [**Honeypot Attack Analysis**](https://github.com/rizwankarimlam/Honeypot-Attack-Analysis), an intelligent honeypot-based network attack detection and analysis system with machine learning
+- 🔬 Final year (Project) project: [**Honeypot Attack Analysis**](https://github.com/rizwankarimlam/Honeypot-Attack-Analysis), an intelligent honeypot-based network attack detection and analysis system with machine learning
 - 🛡️ Focused on **digital forensics, OSINT** and building **security tools in Python**
 - 🏆 **Vice President** of the DIU Cyber Security Club and **Research Head** of its Research Wing
 - 💼 Cyber Security Intern (remote) at **Decodelabs** (Jun – Aug 2026)
